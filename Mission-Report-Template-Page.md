@@ -9,16 +9,21 @@
 
 # Mission Shots
 ![Mission Shot 1](https://via.placeholder.com/640x400)
+
 {Shot 1 Legend}
 
 ![Mission Shot 2](https://via.placeholder.com/640x400)
+
 {Shot 1 Legend}
 
 ![Mission Shot 3](https://via.placeholder.com/640x400)
+
 {Shot 1 Legend}
 
 ![Mission Shot 4](https://via.placeholder.com/640x400)
+
 {Shot 1 Legend}
 
 ![Mission Shot 5](https://via.placeholder.com/640x400)
+
 {Shot 1 Legend}
