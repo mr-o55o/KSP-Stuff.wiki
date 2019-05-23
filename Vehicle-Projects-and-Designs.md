@@ -3,7 +3,7 @@
 # Ground Vehicles
 
 # Planes
-* [K14 "Dart" VTOL Supersonic Spaceplane](https://github.com/mr-o55o/KSP-Stuff/wiki/K-14-Dart-VTOL-Supersonic-Plane)
+* [K14 "Dart" VTOL Supersonic Spaceplane](https://github.com/mr-o55o/KSP-Stuff/wiki/K14-%22Dart%22--VTOL-Supersonic-Plane)
 * K17 "Moth" Lynx Rover Carrier
 * K21B "Vertigo" Training Plane
 
