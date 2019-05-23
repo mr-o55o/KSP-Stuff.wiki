@@ -1,6 +1,7 @@
 ![Page Banner](https://via.placeholder.com/600x120?text=Vehicles+page+banner)
 
 # Ground Vehicles
+* Lynx Scientific Buggy
 * Lynx Mobile Laboratory Truck
 * Lynx Tanker Truck
 
