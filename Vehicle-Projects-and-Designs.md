@@ -8,7 +8,11 @@
 * K21B "Vertigo" Training Plane
 
 # Spaceships
+* Falcon 2K Station Resupplier
+* Firefly 2K Local Transfer Ship
 
 # Ground Infrastructures
 
 # Space Infrastrucutures
+* Munar Gateway
+* Minmus Gateway
