@@ -7,7 +7,7 @@ Designed to fulfil scientific contracts on the surface as well as in the upper a
 
 ### Vehicle Info
 * **Mass:** 25 t fully loaded
-* **Effective Range:** 1500 Km
+* **Effective Range:** 1500 Km - about 1,5 hours of flight
 * **Top Speed:** 650 m/s @ 10.000 m
 * **Max Ceiling:** 22.000 m
 * **Payload:** 2000 Kg (mainly scientific instruments)
