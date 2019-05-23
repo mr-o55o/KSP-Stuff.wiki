@@ -1,7 +1,7 @@
 # Vehicle Name
 ### Vehicle short description
 
-[Shots] [Shots] [Shots]
+![Placeholder](https://via.placeholder.com/150)
 
 
 * Vehicle main characteristic 1
