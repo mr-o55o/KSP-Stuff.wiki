@@ -2,7 +2,7 @@
 ### Vehicle short description
 
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
-
+![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 
 * Vehicle main characteristic 1
 * Vehicle main characteristic 2
