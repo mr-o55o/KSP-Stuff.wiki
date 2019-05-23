@@ -13,6 +13,8 @@
 # Spaceships
 * Falcon 2K Station Resupplier
 * Firefly 2K Local Transfer Ship
+* Ocelot Mun Lander
+* Minmus Hopper
 
 # Spaceplanes
 * under construction
