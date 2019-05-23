@@ -11,6 +11,8 @@ Designed to fulfil scientific contracts on the surface as well as in the upper a
 * Max Ceiling: 22.000 m
 * Payload: 2000 Kg (mainly scientific instruments)
 
+### Additional Notes
+
 ### Dependencies
 * KSP v1.7
 * dependency 2
