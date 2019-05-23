@@ -1,5 +1,4 @@
-# Vehicle Name
-### Vehicle short description
+{vehicle short description}
 
 ***
 
