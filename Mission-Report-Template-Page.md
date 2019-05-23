@@ -1,9 +1,9 @@
 {Mission Short Description}
 
 # Mission Info
-**Target Body:**
-**Crew:** 
-**Duration:**
+* **Target Body:**
+* **Crew:** 
+* **Duration:**
 
 # Involved Vessels/Vehicles
 
