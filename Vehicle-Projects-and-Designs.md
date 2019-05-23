@@ -1,4 +1,4 @@
-![Page Banner](https://via.placeholder.com/468x60?text=Visit+Blogging.com+Now  C/O https://placeholder.com/)
+![Page Banner](https://via.placeholder.com/468x90?text=Vehicles page banner)
 
 # Ground Vehicles
 
