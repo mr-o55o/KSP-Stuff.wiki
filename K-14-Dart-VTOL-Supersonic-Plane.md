@@ -1,12 +1,11 @@
-Designed to fulfil scientific contracts on the surface as well as in the upper atmosphere of Kerbin. Range can be extended with external fuel tanks.
-
+Designed to fulfil scientific contracts on the surface as well as in the upper atmosphere of Kerbin.
 ***
 
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 
 ### Vehicle Info
-* Mass: 25 t
+* Mass: 25 t fully loaded
 * Effective Range: 1500 Km
 * Top Speed: 650 m/s @ 10.000 m
 * Max Ceiling: 22.000 m
