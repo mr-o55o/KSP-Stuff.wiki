@@ -1,5 +1,5 @@
 # Vehicle Name
-## Vehicle short description
+### Vehicle short description
 
 [Shots] [Shots] [Shots]
 
