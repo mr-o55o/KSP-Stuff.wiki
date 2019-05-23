@@ -1,7 +1,7 @@
 # Vehicle Name
 ### Vehicle short description
 
-![Placeholder](https://via.placeholder.com/150)
+![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 
 
 * Vehicle main characteristic 1
