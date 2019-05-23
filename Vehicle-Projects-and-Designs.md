@@ -1,4 +1,4 @@
-![Page Banner](https://via.placeholder.com/468x90?text=Vehicles+page+banner)
+![Page Banner](https://via.placeholder.com/600x120?text=Vehicles+page+banner)
 
 # Ground Vehicles
 
