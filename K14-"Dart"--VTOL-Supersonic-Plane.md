@@ -1,4 +1,5 @@
-Designed to fulfil scientific contracts on the surface as well as in the upper atmosphere of Kerbin, able to cruise at almost mach 2.
+### Vehicle Role
+Designed to fulfil scientific contracts on the surface as well as in the atmosphere of Kerbin, able to cruise at almost mach 2.
 
 ***
 
