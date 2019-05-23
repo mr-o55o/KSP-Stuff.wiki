@@ -1,4 +1,4 @@
-Designed to fulfil scientific contracts on Kerbin
+Designed to fulfil scientific contracts on the surface as well as in the upper atmosphere of Kerbin. Range can be extended with external fuel tanks.
 
 ***
 
