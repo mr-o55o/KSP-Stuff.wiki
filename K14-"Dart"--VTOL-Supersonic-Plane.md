@@ -1,4 +1,5 @@
-Designed to fulfil scientific contracts on the surface as well as in the upper atmosphere of Kerbin.
+Designed to fulfil scientific contracts on the surface as well as in the upper atmosphere of Kerbin, able to cruise at almost mach 2.
+
 ***
 
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
