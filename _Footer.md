@@ -1,1 +1,1 @@
-Footer
+[Vehicle Design Template Page](https://github.com/mr-o55o/KSP-Stuff/wiki/Vehicle-Design-Template-Page)
