@@ -13,3 +13,9 @@
 * Vehicle main characteristic 6
 * Vehicle main characteristic 7
 * Vehicle main characteristic 8
+
+### Mods Dependencies
+* Mod dependency 1
+* Mod dependency 2
+* Mod dependency 3
+* Mod dependency 4
