@@ -1,3 +1,5 @@
+![Page Banner](https://via.placeholder.com/468x60?text=Visit+Blogging.com+Now  C/O https://placeholder.com/)
+
 # Ground Vehicles
 
 # Planes
