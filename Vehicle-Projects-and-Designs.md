@@ -11,7 +11,11 @@
 * Falcon 2K Station Resupplier
 * Firefly 2K Local Transfer Ship
 
+# Spaceplanes
+* under construction
+
 # Ground Infrastructures
+* under construction
 
 # Space Infrastrucutures
 * Munar Gateway
