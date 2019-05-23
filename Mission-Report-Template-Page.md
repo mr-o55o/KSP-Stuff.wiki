@@ -30,6 +30,8 @@
 
 {Shot 1 Legend}
 
+***
+
 ![Mission Shot 5](https://via.placeholder.com/640x400)
 
 {Shot 1 Legend}
