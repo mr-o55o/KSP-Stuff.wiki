@@ -6,13 +6,13 @@ Designed to fulfil scientific contracts on the surface as well as in the upper a
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 
 ### Vehicle Info
-* Mass: 25 t fully loaded
-* Effective Range: 1500 Km
-* Top Speed: 650 m/s @ 10.000 m
-* Max Ceiling: 22.000 m
-* Payload: 2000 Kg (mainly scientific instruments)
-* Parts:
-* Cost:
+* **Mass:** 25 t fully loaded
+* **Effective Range:** 1500 Km
+* **Top Speed:** 650 m/s @ 10.000 m
+* **Max Ceiling:** 22.000 m
+* **Payload:** 2000 Kg (mainly scientific instruments)
+* **Parts:**
+* **Cost:**
 
 ### Additional Notes
 Takes off and lands at 40 m/s.
