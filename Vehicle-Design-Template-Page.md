@@ -4,6 +4,7 @@
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 ![Placeholder](https://via.placeholder.com/320x200) ![Placeholder](https://via.placeholder.com/320x200)
 
+### Vehicle Info
 * Vehicle main characteristic 1
 * Vehicle main characteristic 2
 * Vehicle main characteristic 3
